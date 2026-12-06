@@ -1,0 +1,6 @@
+{
+  "name": "DhanFlow — Daily Finance & Collection System",
+  "description": "Full-stack Indian daily finance management, micro-loan portfolio, automated UPI AutoPay collection, accounting, and staff operations platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
